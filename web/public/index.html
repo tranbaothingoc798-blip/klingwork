@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nalena Review</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── Auth screen ── -->
+<div id="auth-screen">
+  <div class="auth-box">
+    <h1>Nalena Review</h1>
+    <p>Enter the review password to continue</p>
+    <input type="password" id="auth-input" placeholder="Password" autocomplete="current-password">
+    <button class="dl-btn" id="auth-btn" style="width:100%">Sign in</button>
+    <div class="error" id="auth-error"></div>
+  </div>
+</div>
+
+<!-- ── App shell ── -->
+<div id="app">
+
+  <!-- Topbar -->
+  <header class="topbar">
+    <span class="topbar-logo">Nalena <span>Review</span></span>
+    <span class="topbar-spacer"></span>
+    <button class="spend-pill" id="spend-btn">💰 Spend</button>
+    <button class="logout-btn" id="logout-btn">Sign out</button>
+  </header>
+
+  <div class="layout">
+
+    <!-- Sidebar -->
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-label">Briefs &amp; Combos</div>
+      <div id="sidebar-nav"></div>
+    </nav>
+
+    <!-- Main -->
+    <main class="main" id="main">
+      <div class="empty" id="main-empty">Select a combo from the sidebar</div>
+
+      <div id="main-content" style="display:none">
+        <div class="main-header">
+          <div>
+            <div class="main-title" id="main-title"></div>
+            <div class="main-subtitle" id="main-subtitle"></div>
+          </div>
+          <button class="dl-btn" id="dl-btn">⬇ Download ZIP</button>
+        </div>
+        <div class="clip-grid" id="clip-grid"></div>
+      </div>
+    </main>
+
+  </div>
+</div>
+
+<!-- ── Prompt modal ── -->
+<dialog id="prompt-modal">
+  <div class="modal-header">
+    <h2>Clip Details</h2>
+    <button class="modal-close" id="prompt-close">✕</button>
+  </div>
+  <div class="modal-body">
+    <div class="modal-field">
+      <label>Kling Prompt</label>
+      <div class="prompt-text" id="modal-prompt"></div>
+      <button class="copy-btn" id="copy-prompt-btn">Copy prompt</button>
+    </div>
+    <div class="modal-field">
+      <label>Metadata</label>
+      <div class="meta-row" id="modal-meta"></div>
+    </div>
+  </div>
+</dialog>
+
+<!-- ── Spend modal ── -->
+<dialog id="spend-modal">
+  <div class="modal-header">
+    <h2>Spend Summary</h2>
+    <button class="modal-close" id="spend-close">✕</button>
+  </div>
+  <div class="modal-body">
+    <div style="display:flex;gap:8px;margin-bottom:4px">
+      <button class="btn" data-window="today"  id="sw-today">Today</button>
+      <button class="btn" data-window="week"   id="sw-week">This week</button>
+      <button class="btn" data-window="month"  id="sw-month">This month</button>
+      <button class="btn" data-window="all"    id="sw-all">All time</button>
+    </div>
+    <div id="spend-content"></div>
+  </div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

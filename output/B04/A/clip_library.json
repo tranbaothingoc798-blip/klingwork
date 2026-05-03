@@ -1,0 +1,206 @@
+[
+  {
+    "clip_id": "C1_hook_H1",
+    "creator": "C1",
+    "beat": "hook",
+    "variant": "H1",
+    "segment_index": 1,
+    "total_segments": 1,
+    "text": "Everyone's scared to start GLP-1. Most people are scared to stop. Here's what your doctor isn't telling you.",
+    "estimated_seconds": 8,
+    "used_in_combos": [
+      "A"
+    ],
+    "status": "done",
+    "duration": 8,
+    "task_id": "67b874bf38906c33aa8898280b7ce65d",
+    "file": "clips/C1_hook_H1.mp4"
+  },
+  {
+    "clip_id": "C1_setup_seg1",
+    "creator": "C1",
+    "beat": "setup",
+    "variant": null,
+    "segment_index": 1,
+    "total_segments": 3,
+    "text": "Most women I talk to are not afraid of starting a GLP-1. They're afraid of stopping.",
+    "estimated_seconds": 7,
+    "used_in_combos": [
+      "A"
+    ],
+    "status": "done",
+    "duration": 7,
+    "task_id": "e0a31fd9a1a74d5f809fd966c71083f4",
+    "file": "clips/C1_setup_seg1.mp4"
+  },
+  {
+    "clip_id": "C1_setup_seg2",
+    "creator": "C1",
+    "beat": "setup",
+    "variant": null,
+    "segment_index": 2,
+    "total_segments": 3,
+    "text": "There's a viral statistic going around that almost no one maintains weight loss after coming off the medication.",
+    "estimated_seconds": 8,
+    "used_in_combos": [
+      "A"
+    ],
+    "status": "done",
+    "duration": 8,
+    "task_id": "ceedff0699b6b4d98b136776f7384906",
+    "file": "clips/C1_setup_seg2.mp4"
+  },
+  {
+    "clip_id": "C1_setup_seg3",
+    "creator": "C1",
+    "beat": "setup",
+    "variant": null,
+    "segment_index": 3,
+    "total_segments": 3,
+    "text": "That stat is real. But it's measuring the wrong thing.",
+    "estimated_seconds": 4,
+    "used_in_combos": [
+      "A"
+    ],
+    "status": "done",
+    "duration": 4,
+    "task_id": "cce19e016c6365bbeb48c0c22a8c854d",
+    "file": "clips/C1_setup_seg3.mp4"
+  },
+  {
+    "clip_id": "C1_mechanism_M2_seg1",
+    "creator": "C1",
+    "beat": "mechanism",
+    "variant": "M2",
+    "segment_index": 1,
+    "total_segments": 4,
+    "text": "You don't take blood pressure medication for six months and expect to be cured.",
+    "estimated_seconds": 6,
+    "used_in_combos": [
+      "A"
+    ],
+    "status": "done",
+    "duration": 6,
+    "task_id": "7c020888157a63ffe41de936bc9e2589",
+    "file": "clips/C1_mechanism_M2_seg1.mp4"
+  },
+  {
+    "clip_id": "C1_mechanism_M2_seg2",
+    "creator": "C1",
+    "beat": "mechanism",
+    "variant": "M2",
+    "segment_index": 2,
+    "total_segments": 4,
+    "text": "You don't take a statin until your cholesterol drops and quit.",
+    "estimated_seconds": 5,
+    "used_in_combos": [
+      "A"
+    ],
+    "status": "regenerated",
+    "duration": 5,
+    "task_id": "93f355d685ebeabc9c354806c89bc6c9",
+    "file": "clips/C1_mechanism_M2_seg2.mp4"
+  },
+  {
+    "clip_id": "C1_mechanism_M2_seg3",
+    "creator": "C1",
+    "beat": "mechanism",
+    "variant": "M2",
+    "segment_index": 3,
+    "total_segments": 4,
+    "text": "You take it as long as your body needs it. GLP-1 is the same.",
+    "estimated_seconds": 6,
+    "used_in_combos": [
+      "A"
+    ],
+    "status": "done",
+    "duration": 6,
+    "task_id": "087a789bcef8f4ed58034b443c05ff2c",
+    "file": "clips/C1_mechanism_M2_seg3.mp4"
+  },
+  {
+    "clip_id": "C1_mechanism_M2_seg4",
+    "creator": "C1",
+    "beat": "mechanism",
+    "variant": "M2",
+    "segment_index": 4,
+    "total_segments": 4,
+    "text": "The protocol matters more than the molecule.",
+    "estimated_seconds": 3,
+    "used_in_combos": [
+      "A"
+    ],
+    "status": "done",
+    "duration": 3,
+    "task_id": "68153c27fe8d19f6adb98c536c90a188",
+    "file": "clips/C1_mechanism_M2_seg4.mp4"
+  },
+  {
+    "clip_id": "C1_payoff_seg1",
+    "creator": "C1",
+    "beat": "payoff",
+    "variant": null,
+    "segment_index": 1,
+    "total_segments": 3,
+    "text": "At Nalena, every patient gets a long-term maintenance plan from day one. The lowest effective dose.",
+    "estimated_seconds": 7,
+    "used_in_combos": [
+      "A"
+    ],
+    "status": "regenerated",
+    "duration": 7,
+    "task_id": "a783568a62332126491e11dac378fdf5",
+    "file": "clips/C1_payoff_seg1.mp4"
+  },
+  {
+    "clip_id": "C1_payoff_seg2",
+    "creator": "C1",
+    "beat": "payoff",
+    "variant": null,
+    "segment_index": 2,
+    "total_segments": 3,
+    "text": "Built around your biology, not a generic timeline.",
+    "estimated_seconds": 4,
+    "used_in_combos": [
+      "A"
+    ],
+    "status": "done",
+    "duration": 4,
+    "task_id": "aeda45677a126536392850de1e1f9e17",
+    "file": "clips/C1_payoff_seg2.mp4"
+  },
+  {
+    "clip_id": "C1_payoff_seg3",
+    "creator": "C1",
+    "beat": "payoff",
+    "variant": null,
+    "segment_index": 3,
+    "total_segments": 3,
+    "text": "So you don't have to be afraid of starting because you're not setting yourself up to fail.",
+    "estimated_seconds": 7,
+    "used_in_combos": [
+      "A"
+    ],
+    "status": "regenerated",
+    "duration": 7,
+    "task_id": "d69d164d8585c5fafa03dc334172c287",
+    "file": "clips/C1_payoff_seg3.mp4"
+  },
+  {
+    "clip_id": "C1_cta_CTA1",
+    "creator": "C1",
+    "beat": "cta",
+    "variant": "CTA1",
+    "segment_index": 1,
+    "total_segments": 1,
+    "text": "Find out what a sustainable Nalena protocol looks like for your body. Free assessment.",
+    "estimated_seconds": 6,
+    "used_in_combos": [
+      "A"
+    ],
+    "status": "regenerated",
+    "duration": 6,
+    "task_id": "481245ac54fcb108f49c626f8d0496d9",
+    "file": "clips/C1_cta_CTA1.mp4"
+  }
+]

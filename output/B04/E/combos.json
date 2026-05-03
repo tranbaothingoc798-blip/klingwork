@@ -1,0 +1,63 @@
+{
+  "E": {
+    "label": "The Worst-Advice Reveal",
+    "creator": "C1",
+    "sequence": [
+      {
+        "type": "clip",
+        "file": "C1_hook_H5.mp4",
+        "beat": "hook"
+      },
+      {
+        "type": "clip",
+        "file": "C1_setup_seg1.mp4",
+        "beat": "setup"
+      },
+      {
+        "type": "clip",
+        "file": "C1_setup_seg2.mp4",
+        "beat": "setup"
+      },
+      {
+        "type": "clip",
+        "file": "C1_setup_seg3.mp4",
+        "beat": "setup"
+      },
+      {
+        "type": "clip",
+        "file": "C1_mechanism_M1_seg1.mp4",
+        "beat": "mechanism"
+      },
+      {
+        "type": "clip",
+        "file": "C1_mechanism_M1_seg2.mp4",
+        "beat": "mechanism"
+      },
+      {
+        "type": "manual_insert",
+        "beat": "static_bridge",
+        "note": "Editor inserts Nalena product explainer"
+      },
+      {
+        "type": "clip",
+        "file": "C1_payoff_seg1.mp4",
+        "beat": "payoff"
+      },
+      {
+        "type": "clip",
+        "file": "C1_payoff_seg2.mp4",
+        "beat": "payoff"
+      },
+      {
+        "type": "clip",
+        "file": "C1_payoff_seg3.mp4",
+        "beat": "payoff"
+      },
+      {
+        "type": "clip",
+        "file": "C1_cta_CTA1.mp4",
+        "beat": "cta"
+      }
+    ]
+  }
+}

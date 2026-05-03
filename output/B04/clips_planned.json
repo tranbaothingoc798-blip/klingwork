@@ -1,0 +1,120 @@
+{
+  "H1": [
+    {
+      "text": "Everyone's scared to start GLP-1. Most people are scared to stop. Here's what your doctor isn't telling you.",
+      "words": 18
+    }
+  ],
+  "H2": [
+    {
+      "text": "Yes, you have to keep taking it. So does your blood pressure medication.",
+      "words": 13
+    }
+  ],
+  "H3": [
+    {
+      "text": "The dropout problem isn't weight regain. It's that women are pushed off the medication too fast at the wrong dose.",
+      "words": 20
+    }
+  ],
+  "H4": [
+    {
+      "text": "If you stopped GLP-1 and gained back the weight — the program failed you. Not the other way around.",
+      "words": 19
+    }
+  ],
+  "H5": [
+    {
+      "text": "Why 'just lose it and stop' is the worst advice in modern weight medicine.",
+      "words": 14
+    }
+  ],
+  "setup": [
+    {
+      "text": "Most women I talk to are not afraid of starting a GLP-1. They're afraid of stopping.",
+      "words": 16
+    },
+    {
+      "text": "There's a viral statistic going around that almost no one maintains weight loss after coming off the medication.",
+      "words": 18
+    },
+    {
+      "text": "That stat is real. But it's measuring the wrong thing.",
+      "words": 10
+    }
+  ],
+  "payoff": [
+    {
+      "text": "At Nalena, every patient gets a long-term maintenance plan from day one. The lowest effective dose.",
+      "words": 16
+    },
+    {
+      "text": "Built around your biology, not a generic timeline.",
+      "words": 8
+    },
+    {
+      "text": "So you don't have to be afraid of starting because you're not setting yourself up to fail.",
+      "words": 17
+    }
+  ],
+  "M1": [
+    {
+      "text": "What that viral statistic is actually measuring is what happens when patients are taken off the drug abruptly, at full therapeutic dose, with no maintenance plan and no clinical support.",
+      "words": 30
+    },
+    {
+      "text": "Of course they regain. That isn't a property of the drug. It's a property of bad protocol design.",
+      "words": 18
+    }
+  ],
+  "M2": [
+    {
+      "text": "You don't take blood pressure medication for six months and expect to be cured.",
+      "words": 14
+    },
+    {
+      "text": "You don't take a statin until your cholesterol drops and quit.",
+      "words": 11
+    },
+    {
+      "text": "You take it as long as your body needs it. GLP-1 is the same.",
+      "words": 14
+    },
+    {
+      "text": "The protocol matters more than the molecule.",
+      "words": 7
+    }
+  ],
+  "M3": [
+    {
+      "text": "Most patients drop GLP-1 too fast at the wrong dose because their telehealth provider has no maintenance protocol.",
+      "words": 18
+    },
+    {
+      "text": "At Nalena, every patient has a long-term plan from day one.",
+      "words": 11
+    },
+    {
+      "text": "That includes the lowest effective maintenance dose, titrated over months, not weeks.",
+      "words": 12
+    }
+  ],
+  "CTA1": [
+    {
+      "text": "Find out what a sustainable Nalena protocol looks like for your body. Free assessment.",
+      "words": 14
+    }
+  ],
+  "CTA2": [
+    {
+      "text": "Talk to a clinician who treats GLP-1 like the chronic-condition medication it is. Quiz at joinnalena.com.",
+      "words": 16
+    }
+  ],
+  "CTA3": [
+    {
+      "text": "Stop being afraid of starting because you're afraid of stopping. There's a better way. See if Nalena fits.",
+      "words": 18
+    }
+  ]
+}

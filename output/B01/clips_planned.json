@@ -1,0 +1,143 @@
+{
+  "H1": [
+    {
+      "text": "Most ED treatments are solving the wrong half of the problem.",
+      "words": 11,
+      "speaker": null
+    }
+  ],
+  "H2": [
+    {
+      "text": "There's a molecule that signals the brain before the body. Almost no guy over 50 knows it.",
+      "words": 17,
+      "speaker": null
+    }
+  ],
+  "H3": [
+    {
+      "text": "The reason standard pills take an hour isn't the dose. It's the delivery.",
+      "words": 13,
+      "speaker": null
+    }
+  ],
+  "H4": [
+    {
+      "text": "Wait — it's not a blood-flow issue for most guys over 50?",
+      "words": 12,
+      "speaker": null
+    }
+  ],
+  "H5": [
+    {
+      "text": "My husband's doctor missed this for three years.",
+      "words": 8,
+      "speaker": null
+    }
+  ],
+  "setup": [
+    {
+      "text": "So when guys over 50 say the standard pills aren't working — what's going on?",
+      "words": 15,
+      "speaker": "host"
+    },
+    {
+      "text": "The pills are doing their job. They're just only doing half of it. Arousal starts in the brain.",
+      "words": 18,
+      "speaker": "guest"
+    },
+    {
+      "text": "There's a dopamine pathway — D2 — that has to fire first. Sildenafil and Tadalafil don't touch it.",
+      "words": 18,
+      "speaker": "guest"
+    },
+    {
+      "text": "So the body's ready, but the signal never shows up.",
+      "words": 10,
+      "speaker": "host"
+    }
+  ],
+  "payoff": [
+    {
+      "text": "That's why V3 is built this way. Apomorphine for the brain signal. Sildenafil for firmness. Tadalafil for a 36-hour window.",
+      "words": 20,
+      "speaker": "guest"
+    },
+    {
+      "text": "One sublingual. Ten to fifteen minutes.",
+      "words": 6,
+      "speaker": "guest"
+    }
+  ],
+  "M1": [
+    {
+      "text": "Standard pills only do one thing — widen blood vessels. But arousal starts in the brain.",
+      "words": 16,
+      "speaker": null
+    },
+    {
+      "text": "The D2 dopamine pathway has to fire before the body responds. V3 has Apomorphine — that's a D2 agonist.",
+      "words": 19,
+      "speaker": null
+    },
+    {
+      "text": "It signals the brain. Sildenafil and Tadalafil handle the blood flow. Brain trigger and body response in one sublingual.",
+      "words": 19,
+      "speaker": null
+    }
+  ],
+  "M2": [
+    {
+      "text": "Standard pills go through the stomach. That's why they take 30 to 60 minutes.",
+      "words": 14,
+      "speaker": null
+    },
+    {
+      "text": "V3 dissolves under the tongue — straight into the bloodstream through the tissue.",
+      "words": 13,
+      "speaker": null
+    },
+    {
+      "text": "That's how you get to 10 to 15 minutes. And Tadalafil keeps the window open for 36 hours.",
+      "words": 18,
+      "speaker": null
+    },
+    {
+      "text": "Fast in, long out.",
+      "words": 4,
+      "speaker": null
+    }
+  ],
+  "M3": [
+    {
+      "text": "Most prescription ED is one molecule. V3 is three — Apomorphine for the brain, Sildenafil for firmness, Tadalafil for duration.",
+      "words": 20,
+      "speaker": null
+    },
+    {
+      "text": "A regular pharmacy can't make that. It has to be compounded. That's why it isn't a household name yet.",
+      "words": 19,
+      "speaker": null
+    }
+  ],
+  "CTA1": [
+    {
+      "text": "Five-minute online assessment. Clinician-reviewed, shipped discreet. VigoMD.com.",
+      "words": 7,
+      "speaker": null
+    }
+  ],
+  "CTA2": [
+    {
+      "text": "See if V3 fits your biology. Free clinician review at VigoMD.com. No doctor's office.",
+      "words": 14,
+      "speaker": null
+    }
+  ],
+  "CTA3": [
+    {
+      "text": "Stop waiting an hour. The 10-minute sublingual is at VigoMD.com. Shipped to your door.",
+      "words": 14,
+      "speaker": null
+    }
+  ]
+}

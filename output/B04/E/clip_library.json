@@ -1,0 +1,176 @@
+[
+  {
+    "clip_id": "C1_hook_H5",
+    "creator": "C1",
+    "beat": "hook",
+    "variant": "H5",
+    "segment_index": 1,
+    "total_segments": 1,
+    "text": "Why 'just lose it and stop' is the worst advice in modern weight medicine.",
+    "estimated_seconds": 6,
+    "used_in_combos": [
+      "E"
+    ],
+    "status": "regenerated",
+    "duration": 6,
+    "task_id": "190ca05630fa2cfc07b525854ffb8167",
+    "file": "clips/C1_hook_H5.mp4",
+    "kling_prompt": "realistic arm movements, the woman says exactly with direct clear energy: \"Why 'just lose it and stop' is the worst advice in modern weight medicine.\"",
+    "ref_image_used": "c1.jpg",
+    "kie_task_id": "864b1d42ee4ab8ad7460224ceb936ea1",
+    "regenerated_at": "2026-05-03T09:16:11.514Z"
+  },
+  {
+    "clip_id": "C1_setup_seg1",
+    "creator": "C1",
+    "beat": "setup",
+    "variant": null,
+    "segment_index": 1,
+    "total_segments": 3,
+    "text": "Most women I talk to are not afraid of starting a GLP-1. They're afraid of stopping.",
+    "estimated_seconds": 7,
+    "used_in_combos": [
+      "E"
+    ],
+    "status": "done",
+    "duration": 7,
+    "task_id": "d7eb53d527f0351253568351a9ad43d9",
+    "file": "clips/C1_setup_seg1.mp4"
+  },
+  {
+    "clip_id": "C1_setup_seg2",
+    "creator": "C1",
+    "beat": "setup",
+    "variant": null,
+    "segment_index": 2,
+    "total_segments": 3,
+    "text": "There's a viral statistic going around that almost no one maintains weight loss after coming off the medication.",
+    "estimated_seconds": 8,
+    "used_in_combos": [
+      "E"
+    ],
+    "status": "done",
+    "duration": 8,
+    "task_id": "a1878b9805aa8eda123688d8b13267ae",
+    "file": "clips/C1_setup_seg2.mp4"
+  },
+  {
+    "clip_id": "C1_setup_seg3",
+    "creator": "C1",
+    "beat": "setup",
+    "variant": null,
+    "segment_index": 3,
+    "total_segments": 3,
+    "text": "That stat is real. But it's measuring the wrong thing.",
+    "estimated_seconds": 4,
+    "used_in_combos": [
+      "E"
+    ],
+    "status": "done",
+    "duration": 4,
+    "task_id": "9ec0bf7fa453e1572eb6c6c2846cd854",
+    "file": "clips/C1_setup_seg3.mp4"
+  },
+  {
+    "clip_id": "C1_mechanism_M1_seg1",
+    "creator": "C1",
+    "beat": "mechanism",
+    "variant": "M1",
+    "segment_index": 1,
+    "total_segments": 2,
+    "text": "What that viral statistic is actually measuring is what happens when patients are taken off the drug abruptly, at full therapeutic dose, with no maintenance plan and no clinical support.",
+    "estimated_seconds": 8,
+    "used_in_combos": [
+      "E"
+    ],
+    "status": "done",
+    "duration": 8,
+    "task_id": "cef248967f7013c73a41624c6075906c",
+    "file": "clips/C1_mechanism_M1_seg1.mp4"
+  },
+  {
+    "clip_id": "C1_mechanism_M1_seg2",
+    "creator": "C1",
+    "beat": "mechanism",
+    "variant": "M1",
+    "segment_index": 2,
+    "total_segments": 2,
+    "text": "Of course they regain. That isn't a property of the drug. It's a property of bad protocol design.",
+    "estimated_seconds": 8,
+    "used_in_combos": [
+      "E"
+    ],
+    "status": "done",
+    "duration": 8,
+    "task_id": "df88f02c223417b09bd7f3a557ad5173",
+    "file": "clips/C1_mechanism_M1_seg2.mp4"
+  },
+  {
+    "clip_id": "C1_payoff_seg1",
+    "creator": "C1",
+    "beat": "payoff",
+    "variant": null,
+    "segment_index": 1,
+    "total_segments": 3,
+    "text": "At Nalena, every patient gets a long-term maintenance plan from day one. The lowest effective dose.",
+    "estimated_seconds": 7,
+    "used_in_combos": [
+      "E"
+    ],
+    "status": "done",
+    "duration": 7,
+    "task_id": "1b3324620832d287dd4e6a199aede4d3",
+    "file": "clips/C1_payoff_seg1.mp4"
+  },
+  {
+    "clip_id": "C1_payoff_seg2",
+    "creator": "C1",
+    "beat": "payoff",
+    "variant": null,
+    "segment_index": 2,
+    "total_segments": 3,
+    "text": "Built around your biology, not a generic timeline.",
+    "estimated_seconds": 4,
+    "used_in_combos": [
+      "E"
+    ],
+    "status": "done",
+    "duration": 4,
+    "task_id": "697b1015c194d5ff43ea496e73d825dd",
+    "file": "clips/C1_payoff_seg2.mp4"
+  },
+  {
+    "clip_id": "C1_payoff_seg3",
+    "creator": "C1",
+    "beat": "payoff",
+    "variant": null,
+    "segment_index": 3,
+    "total_segments": 3,
+    "text": "So you don't have to be afraid of starting because you're not setting yourself up to fail.",
+    "estimated_seconds": 7,
+    "used_in_combos": [
+      "E"
+    ],
+    "status": "done",
+    "duration": 7,
+    "task_id": "f683ca27fd249ee813f1eb092df76071",
+    "file": "clips/C1_payoff_seg3.mp4"
+  },
+  {
+    "clip_id": "C1_cta_CTA1",
+    "creator": "C1",
+    "beat": "cta",
+    "variant": "CTA1",
+    "segment_index": 1,
+    "total_segments": 1,
+    "text": "Find out what a sustainable Nalena protocol looks like for your body. Free assessment.",
+    "estimated_seconds": 6,
+    "used_in_combos": [
+      "E"
+    ],
+    "status": "done",
+    "duration": 6,
+    "task_id": "6f55f09e712e3cbea1387bcae590ddb3",
+    "file": "clips/C1_cta_CTA1.mp4"
+  }
+]

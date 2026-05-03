@@ -1,0 +1,111 @@
+{
+  "hooks": {
+    "H1": "Most ED treatments are solving the wrong half of the problem.",
+    "H2": "There's a molecule that signals the brain before the body. Almost no guy over 50 knows it.",
+    "H3": "The reason standard pills take an hour isn't the dose. It's the delivery.",
+    "H4": "Wait — it's not a blood-flow issue for most guys over 50?",
+    "H5": "My husband's doctor missed this for three years."
+  },
+  "masterScript": {
+    "setup": {
+      "timecode": "0:04–0:18",
+      "text": "Host: So when guys over 50 say the standard pills aren't working — what's going on? Guest: The pills are doing their job. They're just only doing half of it. Arousal starts in the brain. There's a dopamine pathway — D2 — that has to fire first. Sildenafil and Tadalafil don't touch it. Host: So the body's ready, but the signal never shows up."
+    },
+    "bridge": null,
+    "payoff": {
+      "timecode": "0:50–0:58",
+      "text": "Guest: That's why V3 is built this way. Apomorphine for the brain signal. Sildenafil for firmness. Tadalafil for a 36-hour window. One sublingual. Ten to fifteen minutes."
+    },
+    "endCard": {
+      "timecode": "0:58–1:00",
+      "text": "Brain + Body. 10–15 minutes. Online consultation at VigoMD."
+    }
+  },
+  "creators": {
+    "C1": {
+      "format": "podcast",
+      "host": {
+        "label": "The Health Podcaster",
+        "age": "38–45",
+        "role": "Lifestyle health-podcast host",
+        "tone": "Curious, plain-spoken, slightly skeptical",
+        "setting": "Dark studio backdrop · two Shure SM7B mics · warm amber key lights · two-camera setup · pharmacy-grade reference book on table · clean glass of water · neutral wardrobe (host: henley, guest: open collar shirt, no white coat)"
+      },
+      "guest": {
+        "label": "The Compounding Pharmacist",
+        "age": "50–58",
+        "role": "Licensed compounding pharmacist",
+        "tone": "Calm authority, technical without jargon",
+        "setting": "Dark studio backdrop · two Shure SM7B mics · warm amber key lights · two-camera setup · pharmacy-grade reference book on table · clean glass of water · neutral wardrobe (host: henley, guest: open collar shirt, no white coat)"
+      }
+    },
+    "C2": {
+      "format": "podcast",
+      "host": {
+        "label": "The Curious Host",
+        "age": "38–45",
+        "role": "Male generalist podcast host",
+        "tone": "Plain-spoken, asking what the audience is thinking",
+        "setting": "Dark studio backdrop · two Shure SM7B mics · warm key lights · two-camera setup · medical reference text visible · framed credentials soft-focus background · neutral professional wardrobe (no lab coat)"
+      },
+      "guest": {
+        "label": "The Men's Health Doctor",
+        "age": "45–52",
+        "role": "Female MD, men's health/urology background",
+        "tone": "Disarming, factual, zero theater",
+        "setting": "Dark studio backdrop · two Shure SM7B mics · warm key lights · two-camera setup · medical reference text visible · framed credentials soft-focus background · neutral professional wardrobe (no lab coat)"
+      }
+    },
+    "C3": {
+      "format": "podcast",
+      "host": {
+        "label": "The Host",
+        "age": "38–45",
+        "role": "Male generalist podcast host",
+        "tone": "Plain-spoken, audience-proxy tone",
+        "setting": "Dark studio backdrop · two Shure SM7B mics · warm key lights · two-camera setup · notebook and printed studies stacked on table · reading glasses · casual button-down wardrobe (no clinical signaling)"
+      },
+      "guest": {
+        "label": "The Patient Advocate",
+        "age": "55–62",
+        "role": "Articulate former patient turned mechanism-literate advocate",
+        "tone": "Peer-credibility tone, I went down the rabbit hole and here's what I found",
+        "setting": "Dark studio backdrop · two Shure SM7B mics · warm key lights · two-camera setup · notebook and printed studies stacked on table · reading glasses · casual button-down wardrobe (no clinical signaling)"
+      }
+    },
+    "C4": {
+      "format": "podcast",
+      "host": {
+        "label": "The Female Health Podcaster",
+        "age": "38–45",
+        "role": "Female health-podcast host",
+        "tone": "Warm, curious, treats the guest as the source of truth, not a case study",
+        "setting": "Dark studio backdrop · two Shure SM7B mics · warm key lights · two-camera setup · notebook with handwritten notes visible · reading glasses · mug of tea · casual neutral wardrobe (sweater or open blouse, no styling signaling)"
+      },
+      "guest": {
+        "label": "The Wife Who Figured It Out",
+        "age": "48–58",
+        "role": "Real partner of a Vigo MD patient",
+        "tone": "Plain-spoken, matter-of-fact, slightly weary, I did the homework his doctors wouldn't — no theater, no shame, no euphemism",
+        "setting": "Dark studio backdrop · two Shure SM7B mics · warm key lights · two-camera setup · notebook with handwritten notes visible · reading glasses · mug of tea · casual neutral wardrobe (sweater or open blouse, no styling signaling)"
+      }
+    }
+  },
+  "mechanisms": {
+    "M1": "Standard pills only do one thing — widen blood vessels. But arousal starts in the brain. The D2 dopamine pathway has to fire before the body responds. V3 has Apomorphine — that's a D2 agonist. It signals the brain. Sildenafil and Tadalafil handle the blood flow. Brain trigger and body response in one sublingual.",
+    "M2": "Standard pills go through the stomach. That's why they take 30 to 60 minutes. V3 dissolves under the tongue — straight into the bloodstream through the tissue. That's how you get to 10 to 15 minutes. And Tadalafil keeps the window open for 36 hours. Fast in, long out.",
+    "M3": "Most prescription ED is one molecule. V3 is three — Apomorphine for the brain, Sildenafil for firmness, Tadalafil for duration. A regular pharmacy can't make that. It has to be compounded. That's why it isn't a household name yet."
+  },
+  "ctas": {
+    "CTA1": "Five-minute online assessment. Clinician-reviewed, shipped discreet. VigoMD.com.",
+    "CTA2": "See if V3 fits your biology. Free clinician review at VigoMD.com. No doctor's office.",
+    "CTA3": "Stop waiting an hour. The 10-minute sublingual is at VigoMD.com. Shipped to your door."
+  },
+  "wave1": {
+    "A": { "hook": "H1", "creator": "C1", "mechanism": "M1", "cta": "CTA1", "label": "The Pharmacist's Reframe" },
+    "B": { "hook": "H2", "creator": "C2", "mechanism": "M3", "cta": "CTA2", "label": "The Female Doctor's Reveal" },
+    "C": { "hook": "H3", "creator": "C3", "mechanism": "M2", "cta": "CTA1", "label": "The Patient Advocate's Onset Story" },
+    "D": { "hook": "H4", "creator": "C4", "mechanism": "M1", "cta": "CTA3", "label": "The Wife's Indictment" },
+    "E": { "hook": "H5", "creator": "C4", "mechanism": "M1", "cta": "CTA1", "label": "The Three-Year Confession" }
+  }
+}

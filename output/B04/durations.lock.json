@@ -1,0 +1,242 @@
+{
+  "C1_hook_H1": {
+    "duration": 8,
+    "locked_at": "2026-05-02T01:45:35.294Z",
+    "status": "locked"
+  },
+  "C1_setup_seg1": {
+    "duration": 7,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C1_setup_seg2": {
+    "duration": 8,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C1_setup_seg3": {
+    "duration": 4,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C1_mechanism_M2_seg1": {
+    "duration": 6,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C1_mechanism_M2_seg2": {
+    "duration": 5,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C1_mechanism_M2_seg3": {
+    "duration": 6,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C1_mechanism_M2_seg4": {
+    "duration": 3,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C1_payoff_seg1": {
+    "duration": 7,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C1_payoff_seg2": {
+    "duration": 4,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C1_payoff_seg3": {
+    "duration": 7,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C1_cta_CTA1": {
+    "duration": 6,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C3_hook_H4": {
+    "duration": 8,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C3_setup_seg1": {
+    "duration": 7,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C3_setup_seg2": {
+    "duration": 8,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C3_setup_seg3": {
+    "duration": 4,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C3_mechanism_M1_seg1": {
+    "duration": 8,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C3_mechanism_M1_seg2": {
+    "duration": 8,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C3_payoff_seg1": {
+    "duration": 7,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C3_payoff_seg2": {
+    "duration": 4,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C3_payoff_seg3": {
+    "duration": 7,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C3_cta_CTA2": {
+    "duration": 7,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C2_hook_H3": {
+    "duration": 8,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C2_setup_seg1": {
+    "duration": 7,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C2_setup_seg2": {
+    "duration": 8,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C2_setup_seg3": {
+    "duration": 4,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C2_mechanism_M3_seg1": {
+    "duration": 8,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C2_mechanism_M3_seg2": {
+    "duration": 5,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C2_mechanism_M3_seg3": {
+    "duration": 5,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C2_payoff_seg1": {
+    "duration": 7,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C2_payoff_seg2": {
+    "duration": 4,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C2_payoff_seg3": {
+    "duration": 7,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C2_cta_CTA1": {
+    "duration": 6,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C4_hook_H2": {
+    "duration": 6,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C4_setup_seg1": {
+    "duration": 7,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C4_setup_seg2": {
+    "duration": 8,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C4_setup_seg3": {
+    "duration": 4,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C4_mechanism_M2_seg1": {
+    "duration": 6,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C4_mechanism_M2_seg2": {
+    "duration": 5,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C4_mechanism_M2_seg3": {
+    "duration": 6,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C4_mechanism_M2_seg4": {
+    "duration": 3,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C4_payoff_seg1": {
+    "duration": 7,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C4_payoff_seg2": {
+    "duration": 4,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C4_payoff_seg3": {
+    "duration": 7,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C4_cta_CTA3": {
+    "duration": 8,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C1_hook_H5": {
+    "duration": 6,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C1_mechanism_M1_seg1": {
+    "duration": 8,
+    "locked_at": "2026-05-02T01:04:14.436Z",
+    "status": "locked"
+  },
+  "C1_mechanism_M1_seg2": {
+    "duration": 8,
+    "locked_at": "2026-05-02T01:04:14.437Z",
+    "status": "locked"
+  }
+}

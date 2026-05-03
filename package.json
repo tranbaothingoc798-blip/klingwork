@@ -1,0 +1,17 @@
+{
+  "name": "mcp-nalena",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node workflow.js",
+    "serve": "deno run -A server.js",
+    "backfill-spend": "deno run -A scripts/backfill-spend.js"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.1",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2",
+    "express": "^4.21.2",
+    "archiver": "^7.0.1"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "hooks": {
+    "H1": "Everyone's scared to start GLP-1. Most people are scared to stop. Here's what your doctor isn't telling you.",
+    "H2": "Yes, you have to keep taking it. So does your blood pressure medication.",
+    "H3": "The dropout problem isn't weight regain. It's that women are pushed off the medication too fast at the wrong dose.",
+    "H4": "If you stopped GLP-1 and gained back the weight — the program failed you. Not the other way around.",
+    "H5": "Why 'just lose it and stop' is the worst advice in modern weight medicine."
+  },
+  "masterScript": {
+    "setup": {
+      "timecode": "0:04–0:18",
+      "text": "Most women I talk to are not afraid of starting a GLP-1. They're afraid of stopping. There's a viral statistic going around that almost no one maintains weight loss after coming off the medication. That stat is real. But it's measuring the wrong thing."
+    },
+    "bridge": null,
+    "payoff": {
+      "timecode": "0:50–0:58",
+      "text": "At Nalena, every patient gets a long-term maintenance plan from day one. The lowest effective dose. Built around your biology, not a generic timeline. So you don't have to be afraid of starting because you're not setting yourself up to fail."
+    },
+    "endCard": {
+      "timecode": "0:58–1:00",
+      "text": "Find out what a sustainable Nalena protocol looks like."
+    }
+  },
+  "creators": {
+    "C1": {
+      "label": "The Female Chief Medical Officer",
+      "age": "38–48",
+      "role": "Board-certified physician",
+      "tone": "Calm clinical authority",
+      "setting": "Books · plants · diplomas (off-frame) · clinical desk · soft"
+    },
+    "C2": {
+      "label": "The Female Founder",
+      "age": "35–45",
+      "role": "Conviction-led",
+      "tone": "Evidence-grounded",
+      "setting": "Notebook · framed mission statement · plant · personal"
+    },
+    "C3": {
+      "label": "The Endocrinologist Partner",
+      "age": "45–55",
+      "role": "Real specialist on advisory board",
+      "tone": "Quiet authority",
+      "setting": "Bookshelf · medical certificates · journals · clinical prints"
+    },
+    "C4": {
+      "label": "The Patient-Turned-Maintainer",
+      "age": "44–52",
+      "role": "Real Nalena patient",
+      "tone": "18+ months in maintenance",
+      "setting": "Kitchen · medication on counter (in original packaging) ·"
+    }
+  },
+  "mechanisms": {
+    "M1": "What that viral statistic is actually measuring is what happens when patients are taken off the drug abruptly, at full therapeutic dose, with no maintenance plan and no clinical support. Of course they regain. That isn't a property of the drug. It's a property of bad protocol design.",
+    "M2": "You don't take blood pressure medication for six months and expect to be cured. You don't take a statin until your cholesterol drops and quit. You take it as long as your body needs it. GLP-1 is the same. The protocol matters more than the molecule.",
+    "M3": "Most patients drop GLP-1 too fast at the wrong dose because their telehealth provider has no maintenance protocol. At Nalena, every patient has a long-term plan from day one. That includes the lowest effective maintenance dose, titrated over months, not weeks."
+  },
+  "ctas": {
+    "CTA1": "Find out what a sustainable Nalena protocol looks like for your body. Free assessment.",
+    "CTA2": "Talk to a clinician who treats GLP-1 like the chronic-condition medication it is. Quiz at joinnalena.com.",
+    "CTA3": "Stop being afraid of starting because you're afraid of stopping. There's a better way. See if Nalena fits."
+  },
+  "wave1": {
+    "A": {
+      "label": "The CMO's Reframe",
+      "hook": "H1",
+      "creator": "C1",
+      "mechanism": "M2",
+      "cta": "CTA1"
+    },
+    "B": {
+      "label": "The Endocrinologist's Indictment",
+      "hook": "H4",
+      "creator": "C3",
+      "mechanism": "M1",
+      "cta": "CTA2"
+    },
+    "C": {
+      "label": "The Founder's Vision",
+      "hook": "H3",
+      "creator": "C2",
+      "mechanism": "M3",
+      "cta": "CTA1"
+    },
+    "D": {
+      "label": "The Patient's Plain Talk",
+      "hook": "H2",
+      "creator": "C4",
+      "mechanism": "M2",
+      "cta": "CTA3"
+    },
+    "E": {
+      "label": "The Worst-Advice Reveal",
+      "hook": "H5",
+      "creator": "C1",
+      "mechanism": "M1",
+      "cta": "CTA1"
+    }
+  }
+}
